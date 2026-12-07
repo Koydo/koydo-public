@@ -16,7 +16,7 @@ W ferie zimowe wielu maturzystów wpada w jedną z dwóch skrajności: albo prze
 ## Przejrzyste zasady przed wyborem planu
 
 1. **Próbka bez rejestracji:** Pierwsze zadania można sprawdzić od razu w przeglądarce na [`maturka.app`](https://maturka.app) bez zakładania konta i bez podawania karty.
-2. **Brak obietnicy wyniku:** Żadna strona nie zastąpi własnego rozwiązania arkuszy — narzędzie ma ułatwić systematyczne ćwiczenie i szybkie zrozumienie błędów.
+2. **Brak obietnicy wyniku:** Żadna strona nie zastąpi własnego rozwiązania arkuszy, a narzędzie ma jedynie ułatwić systematyczne ćwiczenie i szybkie zrozumienie błędów.
 3. **Jednorazowy dostęp lub plan miesięczny:** Pełny dostęp w przeglądarce kosztuje `69 zł/mies.`, a jednorazowa opcja aż do `31 sierpnia 2027 r.` (także na termin poprawkowy, bez automatycznego odnawiania) na [`maturka.app/prezent`](https://maturka.app/prezent) wynosi `219,99 zł` do `4 stycznia` oraz `164,99 zł` od `5 stycznia`. Szczegóły prawne znajdują się na [`koydo.app/legal`](https://koydo.app/legal).
 
 ## Najczęściej zadawane pytania

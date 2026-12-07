@@ -4,6 +4,7 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 
 ## Family Learning, Parent Controls & Offline Audio
 
+- [Ad-free early learning apps for ages 2 to 8: parent checklist for 2027](./ad-free-early-learning-apps-ages-2-to-8-parent-guide-2027.md) ([Web version](https://koydo.app/blog/ad-free-early-learning-apps-ages-2-to-8-parent-guide-2027))
 - [Ad-free offline learning apps for long flights and road trips](./ad-free-offline-learning-apps-for-long-flights-and-road-trips.md) ([Web version](https://koydo.app/blog/ad-free-offline-learning-apps-for-long-flights-and-road-trips))
 - [Bedtime and road-trip offline audio stories for ages 2 to 5](./bedtime-and-road-trip-offline-audio-stories-ages-2-to-5.md) ([Web version](https://koydo.app/blog/bedtime-and-road-trip-offline-audio-stories-ages-2-to-5))
 - [Comparing ad-free family learning apps and parent controls for 2027](./comparing-ad-free-family-learning-apps-parent-controls-2027.md) ([Web version](https://koydo.app/blog/comparing-ad-free-family-learning-apps-parent-controls-2027))
@@ -15,9 +16,12 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 ## Homeschool, Co-Op & School Privacy Checklists
 
 - [Homeschool transcript and GPA guide for high school parents](./homeschool-transcript-and-gpa-guide-for-high-school-parents.md) ([Web version](https://koydo.app/blog/homeschool-transcript-and-gpa-guide-for-high-school-parents))
+- [Comparing Koydo Homeschool, Time4Learning, and Homeschool Planet for 2027](./koydo-homeschool-vs-time4learning-and-homeschool-planet-2027.md) ([Web version](https://koydo.app/blog/koydo-homeschool-vs-time4learning-and-homeschool-planet-2027))
+- [Software checklist for microschools and homeschool co-ops in 2027](./microschool-and-homeschool-coop-software-guide-2027.md) ([Web version](https://koydo.app/blog/microschool-and-homeschool-coop-software-guide-2027))
 - [Pairing short web lessons with printable paper workbooks at home](./pairing-short-web-lessons-with-printable-paper-workbooks.md) ([Web version](https://koydo.app/blog/pairing-short-web-lessons-with-printable-paper-workbooks))
 - [School and co-op privacy checklist: FERPA, COPPA, and clear terms](./school-and-coop-privacy-checklist-ferpa-coppa-clear-terms.md) ([Web version](https://koydo.app/blog/school-and-coop-privacy-checklist-ferpa-coppa-clear-terms))
 - [Checking state homeschool requirements using official primary sources](./state-homeschool-requirements-using-official-primary-sources.md) ([Web version](https://koydo.app/blog/state-homeschool-requirements-using-official-primary-sources))
+- [Texas TEFA and US state ESA homeschool calendar and planning guide for 2027](./texas-tefa-and-esa-homeschool-guide-2027.md) ([Web version](https://koydo.app/blog/texas-tefa-and-esa-homeschool-guide-2027))
 - [The 20-minute January homeschool reset without buying more workbooks](./the-20-minute-january-homeschool-reset-guide.md) ([Web version](https://koydo.app/blog/the-20-minute-january-homeschool-reset-guide))
 
 ## Language Learning & Independent Tutors
@@ -26,11 +30,13 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [How much commission do online language tutor platforms take?](./how-much-commission-do-online-language-tutor-platforms-take.md) ([Web version](https://koydo.app/blog/how-much-commission-do-online-language-tutor-platforms-take))
 - [Independent language tutors: flat $19/month software with 0% commission](./independent-language-tutors-keeping-100-percent-of-lesson-fees.md) ([Web version](https://koydo.app/blog/independent-language-tutors-keeping-100-percent-of-lesson-fees))
 - [Koydo Lingua Teach Pro vs tutor marketplaces: flat $19/month with 0% commission](./koydo-lingua-teach-zero-commission-vs-tutor-marketplaces.md) ([Web version](https://koydo.app/blog/koydo-lingua-teach-zero-commission-vs-tutor-marketplaces))
+- [Preply vs italki vs Koydo Lingua Teach Pro: tutor commission math for 2027](./preply-vs-italki-vs-koydo-lingua-teach-pro-tutor-fees-2027.md) ([Web version](https://koydo.app/blog/preply-vs-italki-vs-koydo-lingua-teach-pro-tutor-fees-2027))
 
 ## Matura 2027 (Polski i Matematyka, po polsku)
 
 - [Matura 2027: 15 minut dziennie zamiast maratonu w niedzielę](./matura-2027-15-minut-dziennie-bez-niedzielnego-maratonu.md) ([Web version](https://koydo.app/blog/matura-2027-15-minut-dziennie-bez-niedzielnego-maratonu))
 - [Matura 2027: harmonogram powtórek styczeń–maj i plan rodzica](./matura-2027-harmonogram-powtorek-styczen-maj-plan-rodzica.md) ([Web version](https://koydo.app/blog/matura-2027-harmonogram-powtorek-styczen-maj-plan-rodzica))
+- [Matura 2027: plan powtórek z polskiego i matematyki na ferie zimowe](./matura-2027-jezyk-polski-i-matematyka-plan-na-ferie-zimowe.md) ([Web version](https://koydo.app/blog/matura-2027-jezyk-polski-i-matematyka-plan-na-ferie-zimowe))
 - [Matura 2027: porównanie kursów, aplikacji i FAQ maturka.app](./matura-2027-porownanie-kursow-i-aplikacji-maturka-faq.md) ([Web version](https://koydo.app/blog/matura-2027-porownanie-kursow-i-aplikacji-maturka-faq))
 
 ## Official Links

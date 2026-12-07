@@ -5,10 +5,12 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 ## Family Learning, Parent Controls & Offline Audio
 
 - [Ad-free early learning apps for ages 2 to 8: parent checklist for 2027](./ad-free-early-learning-apps-ages-2-to-8-parent-guide-2027.md) ([Web version](https://koydo.app/blog/ad-free-early-learning-apps-ages-2-to-8-parent-guide-2027))
+- [Ad-Free iPad and Android Tablet Setup for Kids: Parent Guide for 2027](./ad-free-ipad-and-android-tablet-setup-for-kids-parent-guide-2027.md) ([Web version](https://koydo.app/blog/ad-free-ipad-and-android-tablet-setup-for-kids-parent-guide-2027))
 - [Ad-free offline learning apps for long flights and road trips](./ad-free-offline-learning-apps-for-long-flights-and-road-trips.md) ([Web version](https://koydo.app/blog/ad-free-offline-learning-apps-for-long-flights-and-road-trips))
 - [Ad-free screen time rules for winter break travel and kids ages 2 to 8](./ad-free-screen-time-rules-winter-break-ages-2-to-8.md) ([Web version](https://koydo.app/blog/ad-free-screen-time-rules-winter-break-ages-2-to-8))
 - [Bedtime and road-trip offline audio stories for ages 2 to 5](./bedtime-and-road-trip-offline-audio-stories-ages-2-to-5.md) ([Web version](https://koydo.app/blog/bedtime-and-road-trip-offline-audio-stories-ages-2-to-5))
 - [Comparing ad-free family learning apps and parent controls for 2027](./comparing-ad-free-family-learning-apps-parent-controls-2027.md) ([Web version](https://koydo.app/blog/comparing-ad-free-family-learning-apps-parent-controls-2027))
+- [Doozle: Screen-Free and Calm Logic Puzzles for Ages 4 to 12 (2027 Parent Guide)](./doozle-screen-free-and-calm-logic-puzzles-for-ages-4-to-12-2027.md) ([Web version](https://koydo.app/blog/doozle-screen-free-and-calm-logic-puzzles-for-ages-4-to-12-2027))
 - [How to evaluate kid-safe learning apps without guessing](./how-to-evaluate-kid-safe-learning-apps.md) ([Web version](https://koydo.app/blog/how-to-evaluate-kid-safe-learning-apps))
 - [Inside Koydo parent controls: PIN gates, age isolation, and default-off Everyday Tutor](./inside-koydo-parent-controls-pin-and-ai-receipts.md) ([Web version](https://koydo.app/blog/inside-koydo-parent-controls-pin-and-ai-receipts))
 - [Inspecting and deleting learning memory data in Koydo](./inspecting-and-deleting-learning-memory-in-koydo.md) ([Web version](https://koydo.app/blog/inspecting-and-deleting-learning-memory-in-koydo))
@@ -16,6 +18,8 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 
 ## Homeschool, Co-Op & School Privacy Checklists
 
+- [ESA, TEFA, and ClassWallet Homeschool Reimbursement Checklist for 2027](./esa-tefa-classwallet-homeschool-reimbursement-checklist-2027.md) ([Web version](https://koydo.app/blog/esa-tefa-classwallet-homeschool-reimbursement-checklist-2027))
+- [Homeschool High School Transcript and Credits Guide for 2027](./homeschool-high-school-transcript-and-credits-guide-2027.md) ([Web version](https://koydo.app/blog/homeschool-high-school-transcript-and-credits-guide-2027))
 - [Mid-year homeschool switch checklist for January 2027](./homeschool-mid-year-switch-checklist-january-2027.md) ([Web version](https://koydo.app/blog/homeschool-mid-year-switch-checklist-january-2027))
 - [Homeschool transcript and GPA guide for high school parents](./homeschool-transcript-and-gpa-guide-for-high-school-parents.md) ([Web version](https://koydo.app/blog/homeschool-transcript-and-gpa-guide-for-high-school-parents))
 - [Comparing Koydo Homeschool, Time4Learning, and Homeschool Planet for 2027](./koydo-homeschool-vs-time4learning-and-homeschool-planet-2027.md) ([Web version](https://koydo.app/blog/koydo-homeschool-vs-time4learning-and-homeschool-planet-2027))
@@ -30,6 +34,7 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 
 - [Choosing a language app for teens (16+) and adults: native menus and depth honesty](./choosing-a-language-app-for-teens-16-plus-and-adults.md) ([Web version](https://koydo.app/blog/choosing-a-language-app-for-teens-16-plus-and-adults))
 - [How much commission do online language tutor platforms take?](./how-much-commission-do-online-language-tutor-platforms-take.md) ([Web version](https://koydo.app/blog/how-much-commission-do-online-language-tutor-platforms-take))
+- [Independent Language Tutor 0% Commission Business Guide for 2027](./independent-language-tutor-0-percent-commission-business-guide-2027.md) ([Web version](https://koydo.app/blog/independent-language-tutor-0-percent-commission-business-guide-2027))
 - [Independent language tutors: flat $19/month software with 0% commission](./independent-language-tutors-keeping-100-percent-of-lesson-fees.md) ([Web version](https://koydo.app/blog/independent-language-tutors-keeping-100-percent-of-lesson-fees))
 - [Koydo Lingua Teach Pro vs tutor marketplaces: flat $19/month with 0% commission](./koydo-lingua-teach-zero-commission-vs-tutor-marketplaces.md) ([Web version](https://koydo.app/blog/koydo-lingua-teach-zero-commission-vs-tutor-marketplaces))
 - [Independent language tutor teaching stack with 0% lesson commission in 2027](./language-tutor-independent-teaching-stack-zero-commission-2027.md) ([Web version](https://koydo.app/blog/language-tutor-independent-teaching-stack-zero-commission-2027))
@@ -40,6 +45,7 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [Matura 2027: 15 minut dziennie zamiast maratonu w niedzielę](./matura-2027-15-minut-dziennie-bez-niedzielnego-maratonu.md) ([Web version](https://koydo.app/blog/matura-2027-15-minut-dziennie-bez-niedzielnego-maratonu))
 - [Matura 2027: harmonogram powtórek styczeń–maj i plan rodzica](./matura-2027-harmonogram-powtorek-styczen-maj-plan-rodzica.md) ([Web version](https://koydo.app/blog/matura-2027-harmonogram-powtorek-styczen-maj-plan-rodzica))
 - [Matura 2027: plan powtórek z polskiego i matematyki na ferie zimowe](./matura-2027-jezyk-polski-i-matematyka-plan-na-ferie-zimowe.md) ([Web version](https://koydo.app/blog/matura-2027-jezyk-polski-i-matematyka-plan-na-ferie-zimowe))
+- [Matura 2027 z matematyki podstawowej: plan powtórek dział po dziale i praca z arkuszami CKE](./matura-2027-matematyka-podstawowa-plan-powtorek-i-arkusze-cke.md) ([Web version](https://koydo.app/blog/matura-2027-matematyka-podstawowa-plan-powtorek-i-arkusze-cke))
 - [Matura 2027: tygodniowy plan powtórek od stycznia do maja w cenie 164,99 zł](./matura-2027-od-stycznia-do-maja-plan-tygodniowy-164-99.md) ([Web version](https://koydo.app/blog/matura-2027-od-stycznia-do-maja-plan-tygodniowy-164-99))
 - [Matura 2027: porównanie kursów, aplikacji i FAQ maturka.app](./matura-2027-porownanie-kursow-i-aplikacji-maturka-faq.md) ([Web version](https://koydo.app/blog/matura-2027-porownanie-kursow-i-aplikacji-maturka-faq))
 

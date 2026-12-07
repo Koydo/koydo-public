@@ -1,0 +1,42 @@
+# Koydo Public Family, Homeschool, Language & Exam Guides
+
+Plain-language guides for parents, homeschool families, co-ops, language tutors, and Polish Matura students. Every guide mirrors the published article on [koydo.app](https://koydo.app/blog) with step-by-step checklists, direct pricing facts, and verified primary-source references.
+
+## Family Learning, Parent Controls & Offline Audio
+
+- [Ad-free offline learning apps for long flights and road trips](./ad-free-offline-learning-apps-for-long-flights-and-road-trips.md) ([Web version](https://koydo.app/blog/ad-free-offline-learning-apps-for-long-flights-and-road-trips))
+- [Bedtime and road-trip offline audio stories for ages 2 to 5](./bedtime-and-road-trip-offline-audio-stories-ages-2-to-5.md) ([Web version](https://koydo.app/blog/bedtime-and-road-trip-offline-audio-stories-ages-2-to-5))
+- [Comparing ad-free family learning apps and parent controls for 2027](./comparing-ad-free-family-learning-apps-parent-controls-2027.md) ([Web version](https://koydo.app/blog/comparing-ad-free-family-learning-apps-parent-controls-2027))
+- [How to evaluate kid-safe learning apps without guessing](./how-to-evaluate-kid-safe-learning-apps.md) ([Web version](https://koydo.app/blog/how-to-evaluate-kid-safe-learning-apps))
+- [Inside Koydo parent controls: PIN gates, age isolation, and activity receipts](./inside-koydo-parent-controls-pin-and-ai-receipts.md) ([Web version](https://koydo.app/blog/inside-koydo-parent-controls-pin-and-ai-receipts))
+- [Inspecting and deleting learning memory data in Koydo](./inspecting-and-deleting-learning-memory-in-koydo.md) ([Web version](https://koydo.app/blog/inspecting-and-deleting-learning-memory-in-koydo))
+- [Why children's learning apps should skip streak guilt and noise](./why-childrens-learning-apps-should-skip-streak-guilt.md) ([Web version](https://koydo.app/blog/why-childrens-learning-apps-should-skip-streak-guilt))
+
+## Homeschool, Co-Op & School Privacy Checklists
+
+- [Homeschool transcript and GPA guide for high school parents](./homeschool-transcript-and-gpa-guide-for-high-school-parents.md) ([Web version](https://koydo.app/blog/homeschool-transcript-and-gpa-guide-for-high-school-parents))
+- [Pairing short web lessons with printable paper workbooks at home](./pairing-short-web-lessons-with-printable-paper-workbooks.md) ([Web version](https://koydo.app/blog/pairing-short-web-lessons-with-printable-paper-workbooks))
+- [School and co-op privacy checklist: FERPA, COPPA, and clear terms](./school-and-coop-privacy-checklist-ferpa-coppa-clear-terms.md) ([Web version](https://koydo.app/blog/school-and-coop-privacy-checklist-ferpa-coppa-clear-terms))
+- [Checking state homeschool requirements using official primary sources](./state-homeschool-requirements-using-official-primary-sources.md) ([Web version](https://koydo.app/blog/state-homeschool-requirements-using-official-primary-sources))
+- [The 20-minute January homeschool reset without buying more workbooks](./the-20-minute-january-homeschool-reset-guide.md) ([Web version](https://koydo.app/blog/the-20-minute-january-homeschool-reset-guide))
+
+## Language Learning & Independent Tutors
+
+- [Choosing a language app for teens (16+) and adults: native menus and depth honesty](./choosing-a-language-app-for-teens-16-plus-and-adults.md) ([Web version](https://koydo.app/blog/choosing-a-language-app-for-teens-16-plus-and-adults))
+- [How much commission do online language tutor platforms take?](./how-much-commission-do-online-language-tutor-platforms-take.md) ([Web version](https://koydo.app/blog/how-much-commission-do-online-language-tutor-platforms-take))
+- [Independent language tutors: flat $19/month software with 0% commission](./independent-language-tutors-keeping-100-percent-of-lesson-fees.md) ([Web version](https://koydo.app/blog/independent-language-tutors-keeping-100-percent-of-lesson-fees))
+- [Koydo Lingua Teach Pro vs tutor marketplaces: flat $19/month with 0% commission](./koydo-lingua-teach-zero-commission-vs-tutor-marketplaces.md) ([Web version](https://koydo.app/blog/koydo-lingua-teach-zero-commission-vs-tutor-marketplaces))
+
+## Matura 2027 (Polski i Matematyka, po polsku)
+
+- [Matura 2027: 15 minut dziennie zamiast maratonu w niedzielę](./matura-2027-15-minut-dziennie-bez-niedzielnego-maratonu.md) ([Web version](https://koydo.app/blog/matura-2027-15-minut-dziennie-bez-niedzielnego-maratonu))
+- [Matura 2027: harmonogram powtórek styczeń–maj i plan rodzica](./matura-2027-harmonogram-powtorek-styczen-maj-plan-rodzica.md) ([Web version](https://koydo.app/blog/matura-2027-harmonogram-powtorek-styczen-maj-plan-rodzica))
+- [Matura 2027: porównanie kursów, aplikacji i FAQ maturka.app](./matura-2027-porownanie-kursow-i-aplikacji-maturka-faq.md) ([Web version](https://koydo.app/blog/matura-2027-porownanie-kursow-i-aplikacji-maturka-faq))
+
+## Official Links
+
+- Main site: [koydo.app](https://www.koydo.app)
+- Privacy and child-safety terms: [koydo.app/legal](https://koydo.app/legal)
+- Household plans: [app.koydo.app/pricing](https://app.koydo.app/pricing)
+- Free preschool audio preview (no sign-in): [sprouts.koydo.app/stories](https://sprouts.koydo.app/stories)
+- Calm browser Matura prep (Poland): [maturka.app](https://maturka.app)

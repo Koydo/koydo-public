@@ -55,6 +55,10 @@ This repository will not include:
 - learner data or private analytics
 - unpublished partner or customer information
 
+## Family Safety & Learning Guides
+
+Public plain-language guides covering ad-free family controls, offline preschool audio, homeschool planning, independent language tutors, and Polish Matura prep live in [`docs/guides/README.md`](./docs/guides/README.md).
+
 ## Status
 
 Koydo's product repositories are private while the platform continues through launch preparation, security review, and public-surface cleanup. Public documentation will expand over time.

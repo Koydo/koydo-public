@@ -10,7 +10,7 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [Bedtime and road-trip offline audio stories for ages 2 to 5](./bedtime-and-road-trip-offline-audio-stories-ages-2-to-5.md) ([Web version](https://koydo.app/blog/bedtime-and-road-trip-offline-audio-stories-ages-2-to-5))
 - [Comparing ad-free family learning apps and parent controls for 2027](./comparing-ad-free-family-learning-apps-parent-controls-2027.md) ([Web version](https://koydo.app/blog/comparing-ad-free-family-learning-apps-parent-controls-2027))
 - [How to evaluate kid-safe learning apps without guessing](./how-to-evaluate-kid-safe-learning-apps.md) ([Web version](https://koydo.app/blog/how-to-evaluate-kid-safe-learning-apps))
-- [Inside Koydo parent controls: PIN gates, age isolation, and activity receipts](./inside-koydo-parent-controls-pin-and-ai-receipts.md) ([Web version](https://koydo.app/blog/inside-koydo-parent-controls-pin-and-ai-receipts))
+- [Inside Koydo parent controls: PIN gates, age isolation, and default-off Everyday Tutor](./inside-koydo-parent-controls-pin-and-ai-receipts.md) ([Web version](https://koydo.app/blog/inside-koydo-parent-controls-pin-and-ai-receipts))
 - [Inspecting and deleting learning memory data in Koydo](./inspecting-and-deleting-learning-memory-in-koydo.md) ([Web version](https://koydo.app/blog/inspecting-and-deleting-learning-memory-in-koydo))
 - [Why children's learning apps should skip streak guilt and noise](./why-childrens-learning-apps-should-skip-streak-guilt.md) ([Web version](https://koydo.app/blog/why-childrens-learning-apps-should-skip-streak-guilt))
 

@@ -17,7 +17,7 @@ Boarding a five-hour flight or driving across dead highway cell zones is the wor
 ### Ages `2` to `5`: offline stories and gentle songs (`Koydo Sprouts`)
 Young children get overstimulated quickly by fast-cut cartoons in cramped airplane seats. Narrated audio stories and slow, original sing-along songs keep attention calm without flashing bright loops. Parents can open today's featured story at [`sprouts.koydo.app/stories`](https://sprouts.koydo.app/stories) and song at [`sprouts.koydo.app/music`](https://sprouts.koydo.app/music) free with zero sign-in and zero ads.
 
-### Ages `6` to `12`: calm logic puzzles (`Doozle`) and multi-age lessons (`Koydo Family`)
+### Ages `4` to `12`: calm logic puzzles (`Doozle`) and multi-age lessons (`Koydo Family`)
 For elementary travelers, short logic challenges such as Sudoku, Tangram, Tower of Hanoi, and number cages keep minds engaged without noisy reward sirens. `Doozle` runs offline without ads or account walls, and its Parent PIN limit tracks active minutes so a child can finish a puzzle before the screen pauses. When siblings share a household plan, [`koydo.school/early-learning`](https://koydo.school/early-learning) lets parents set up `6` distinct profiles under `Koydo Family` (`$17/month` or `$169/year`), keeping optional help tools turned off behind the `Parent PIN`.
 
 ### Paper backup for the seat-back pocket
@@ -31,7 +31,7 @@ Yes. Today's story and original sing-along preview open free at sprouts.koydo.ap
 
 ### How much does Koydo Family cost for a multi-child road trip?
 
-Koydo Family costs $17/month or $169/year and covers up to 6 distinct child profiles from ages 2 to 18+ under one parent login.
+Koydo Family costs $17/month or $169/year and covers up to 6 distinct child profiles under one parent login.
 
 ### Are there ads or open chat rooms inside Koydo Family or Doozle?
 

@@ -45,8 +45,10 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 
 ## Official Links
 
-- Main site: [koydo.app](https://www.koydo.app)
-- Privacy and child-safety terms: [koydo.app/legal](https://koydo.app/legal)
-- Household plans: [app.koydo.app/pricing](https://app.koydo.app/pricing)
-- Free preschool audio preview (no sign-in): [sprouts.koydo.app/stories](https://sprouts.koydo.app/stories)
+- Main school & family hub: [koydo.school](https://koydo.school)
+- Family & early learning: [koydo.school/early-learning](https://koydo.school/early-learning)
+- US homeschool planning: [koydo.school/families](https://koydo.school/families)
+- Independent adult language tutors (16+): [koydo.school/tutors](https://koydo.school/tutors)
 - Calm browser Matura prep (Poland): [maturka.app](https://maturka.app)
+- Free preschool audio preview (no sign-in): [sprouts.koydo.app/stories](https://sprouts.koydo.app/stories)
+- Privacy and child-safety terms: [koydo.app/legal](https://koydo.app/legal)

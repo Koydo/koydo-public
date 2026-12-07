@@ -19,7 +19,7 @@ Percentage fees feel small during your first ten lessons. Once a teacher builds 
 Marketplaces charge high cuts because they supply initial discovery. Once a student returns month after month or refers coworkers, keeping them inside a permanent `15%` to `33%` fee loop taxes your own marketing work.
 
 ### 2. What software tools do independent adult learners expect?
-Students aged `16+` want clear between-class review rather than fragmented Google Docs and chat threads. Pairing direct tutor sessions on [`koydo.school/tutors`](https://koydo.school/tutors) with [`Koydo Lingua Premium`](https://lingua.koydo.app) (`$9/month` with native-language menus) gives learners structured daily reinforcement without platform lock-in.
+Students aged `16+` want clear between-class review rather than fragmented Google Docs and chat threads. Pairing direct tutor sessions on [`koydo.school/tutors`](https://koydo.school/tutors) with [`Koydo Lingua Premium`](https://koydo.school/tutors) (`$9/month` with native-language menus) gives learners structured daily reinforcement without platform lock-in.
 
 ### 3. Can you test a flat-fee workflow risk-free before moving schedules?
 Educators can start a `14-day` free trial on `Koydo Lingua Teach Pro` at [`koydo.school/tutors`](https://koydo.school/tutors) with zero credit card required and verify all privacy and billing terms at [`koydo.app/legal`](https://koydo.app/legal).

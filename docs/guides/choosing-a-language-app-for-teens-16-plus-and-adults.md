@@ -8,7 +8,7 @@ If you ever froze up ordering coffee in Paris, Rome, or Madrid despite carrying 
 Understanding why a verb shifts or when formal address matters goes twice as fast when menus, prompts, and grammar notes appear in a language you already read effortlessly.
 
 ### Honest course depth across every language
-Too many apps list dozens of flags on a billboard while burying shallow flashcards underneath. [Koydo Lingua](https://lingua.koydo.app) pairs honest reading, listening, and speaking readiness labels cleanly so learners see real depth upfront.
+Too many apps list dozens of flags on a billboard while burying shallow flashcards underneath. [Koydo Lingua](https://koydo.school/tutors) pairs honest reading, listening, and speaking readiness labels cleanly so learners see real depth upfront.
 
 ### Skip the fluff with a quick placement check
 Take the free placement check at [`lingua.koydo.app/placement-test`](https://lingua.koydo.app/placement-test) before buying anything, start from the right chapter, and practice on your own schedule without streak guilt.

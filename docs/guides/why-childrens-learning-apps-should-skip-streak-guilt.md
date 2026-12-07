@@ -8,7 +8,7 @@ Parents often notice a strange shift a week after installing a streak-heavy lear
 When an app rewards speed taps and punishes missed days, thoughtful learners learn the wrong lesson. Kids guess quickly instead of reading carefully, and parents end up mediating tears because a family camping trip broke a seven-day chain.
 
 ### Responsible software helps kids stop on time
-Good children's software respects the rest of a child's day. On [Koydo](https://app.koydo.app/pricing), short focused lessons, bedtime audio narration, and printable worksheets are built around a clear beginning and a peaceful finish so the tablet closes smoothly when it is time for dinner or sleep.
+Good children's software respects the rest of a child's day. On [Koydo](https://koydo.school/early-learning), short focused lessons, bedtime audio narration, and printable worksheets are built around a clear beginning and a peaceful finish so the tablet closes smoothly when it is time for dinner or sleep.
 
 ### Calm repetition over artificial urgency
 Real confidence grows from quiet wins: finishing one story together, mastering a tricky subtraction step, or singing along in the back seat during a long drive. Zero pop-up ads, zero loud casino bells, and zero guilt alerts keep home learning joyful.

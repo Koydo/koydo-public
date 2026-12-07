@@ -4,7 +4,7 @@ Choosing a family learning app gets harder when every product calls itself kid-s
 
 ## Side-by-side comparison: household controls and pricing
 
-| Check for parents | Koydo Family (`app.koydo.app/pricing`) | Typical ad-supported free kids apps | Typical single-child streak apps |
+| Check for parents | Koydo Family (`koydo.school/early-learning`) | Typical ad-supported free kids apps | Typical single-child streak apps |
 |---|---|---|---|
 | Household pricing | `$17/month` or `$169/year` for up to `6` kids | Free with ads or in-app coin packs | Often billed per child profile or per subject |
 | Advertising inside lessons | Zero ads and zero ad-network trackers | Mid-roll video ads or banner upsells | Frequent upgrade prompts in free tiers |
@@ -29,7 +29,7 @@ Kids remember concepts better when they slow down to think through a puzzle. `Do
 
 ## What parents can verify right now
 
-Parents can read the full COPPA and privacy notices at [`koydo.app/legal`](https://koydo.app/legal), open a free toddler story at [`sprouts.koydo.app/stories`](https://sprouts.koydo.app/stories), or compare household plans at [`app.koydo.app/pricing`](https://app.koydo.app/pricing).
+Parents can read the full COPPA and privacy notices at [`koydo.app/legal`](https://koydo.app/legal), open a free toddler story at [`sprouts.koydo.app/stories`](https://sprouts.koydo.app/stories), or compare household plans at [`koydo.school/early-learning`](https://koydo.school/early-learning).
 
 ## Frequently Asked Questions
 

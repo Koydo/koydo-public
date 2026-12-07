@@ -21,7 +21,7 @@ Keep daily morning plans under three core blocks, aim for short focused sessions
 
 ### Can parents plan one child free on Koydo Homeschool?
 
-Yes. Parents can organize one learner's schedule free on the web at homeschool.koydo.app with no credit card required.
+Yes. Parents can organize one learner's schedule free on the web at koydo.school/families with no credit card required.
 
 ### Can high-school homeschoolers preview a GPA transcript free?
 

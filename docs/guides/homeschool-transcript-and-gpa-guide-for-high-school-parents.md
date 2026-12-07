@@ -32,7 +32,7 @@ Keep the transcript itself to one clean page whenever possible. Store textbook t
 
 Waiting four years turns simple bookkeeping into archaeology. Parents can inspect state-specific high-school rules with official primary-source links at [`homeschool.koydo.app/homeschooling`](https://homeschool.koydo.app/homeschooling) and preview a clean transcript layout free on the web at [`homeschool.koydo.app/free-transcript`](https://homeschool.koydo.app/free-transcript) with no credit card needed.
 
-| Plan on `homeschool.koydo.app` (Web Only) | Price | What it includes for high-school parents |
+| Plan on `koydo.school/families` (Web Only) | Price | What it includes for high-school parents |
 |---|---|---|
 | `Free Explore` | `$0` (no credit card) | State requirement guides, `1`-learner weekly planner, transcript preview |
 | `Homeschool Premium` | `$20/month` or `$200/year` | `1` learner profile, saved daily logs, gradebook, watermark-free printable worksheets, transcripts, family vault |

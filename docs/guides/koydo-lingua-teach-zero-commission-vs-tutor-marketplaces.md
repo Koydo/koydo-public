@@ -4,7 +4,7 @@ Independent language teachers rarely mind paying a fair price for good classroom
 
 ## Commission math: flat software vs percentage cuts
 
-| Cost item | Koydo Lingua Teach Pro (`lingua.koydo.app`) | Percentage tutor marketplaces |
+| Cost item | Koydo Lingua Teach Pro (`koydo.school/tutors`) | Percentage tutor marketplaces |
 |---|---|---|
 | Platform pricing model | Flat `$19/month` software subscription | `18%` to `33%` commission per lesson hour |
 | Cut on direct student tuition | `0%` commission (`100%` stays with tutor) | Recurring cut on every repeat booking |
@@ -26,7 +26,7 @@ Students can verify their real starting chapter with the free browser check at [
 
 ## Next steps for educators and adult learners (`16+`)
 
-- Independent teachers working with `16+` students can explore `Koydo Lingua Teach` and start the `14`-day no-card trial of `Koydo Lingua Teach Pro` (`$19/month`, `0%` commission) at [`lingua.koydo.app`](https://lingua.koydo.app).
+- Independent teachers working with `16+` students can explore `Koydo Lingua Teach` and start the `14`-day no-card trial of `Koydo Lingua Teach Pro` (`$19/month`, `0%` commission) at [`koydo.school/tutors`](https://koydo.school/tutors).
 - Adult learners (`16+`) can run the free placement check at [`lingua.koydo.app/placement-test`](https://lingua.koydo.app/placement-test) or compare `Koydo Lingua Premium` (`$9/month`).
 
 ## Frequently Asked Questions

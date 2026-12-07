@@ -11,7 +11,7 @@ Rozwiązanie kilku zadań dziennie w 15 minut nie wywołuje presji. Najważniejs
 Wejdź na [`maturka.app`](https://maturka.app) i przetestuj zadania od razu w przeglądarce bez zakładania konta. To szybki sposób, aby zobaczyć formę powtórek przed podjęciem decyzji.
 
 ### Jednorazowy prezent pod choinkę lub na Nowy Rok
-Dla rodziców i dziadków działa strona [`maturka.app/prezent`](https://maturka.app/prezent): jednorazowy dostęp na cały okres do matury 2027 kosztuje `219,99 zł` (cena świąteczno-noworoczna do `4 stycznia`, standardowo `69 zł/mies.` w planie miesięcznym), nic się samoczynnie nie odnawia, a czas dostępu startuje dopiero po wpisaniu kodu z eleganckiej karty do druku.
+Dla rodziców i dziadków działa strona [`maturka.app/prezent`](https://maturka.app/prezent): jednorazowy dostęp na cały okres do matury 2027 (aż do `31 sierpnia 2027 r.`) kosztuje `219,99 zł` (cena świąteczno-noworoczna do `4 stycznia`, następnie `164,99 zł` od `5 stycznia`, albo `69 zł/mies.` w planie miesięcznym), nic się samoczynnie nie odnawia, a czas dostępu startuje dopiero po wpisaniu kodu z eleganckiej karty do druku.
 
 ## Najczęściej zadawane pytania
 
@@ -21,7 +21,7 @@ Nie. Pierwsze zadania do matury 2027 otworzysz od razu w przeglądarce bez rejes
 
 ### Jak działa jednorazowy prezent na maturka.app/prezent?
 
-Płacisz raz (219,99 zł w promocji do 4 stycznia), nic się automatycznie nie odnawia, a dostęp rusza dopiero w chwili, gdy maturzysta wpisze kod z karty do druku.
+Płacisz raz (219,99 zł w promocji do 4 stycznia albo 164,99 zł od 5 stycznia), nic się automatycznie nie odnawia, a dostęp rusza dopiero w chwili, gdy maturzysta wpisze kod z karty do druku.
 
 ### Ile trwa codzienna powtórka w Koydo Matura?
 

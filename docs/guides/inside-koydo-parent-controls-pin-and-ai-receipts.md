@@ -5,13 +5,13 @@ Sharing one family tablet across children of different ages usually forces paren
 ## Built-in safeguards parents actually use
 
 ### One household plan, six calm profiles
-Instead of charging separately per sibling, [Koydo Family](https://app.koydo.app/pricing) includes up to 6 ad-free profiles under `$17/month` (or `$169/year`). Each child sees only the reading level, phonics stories, math puzzles, or language practice matched to their stage.
+Instead of charging separately per sibling, [Koydo Family](https://koydo.school/early-learning) includes up to 6 ad-free profiles under `$17/month` (or `$169/year`). Each child sees only the reading level, phonics stories, math puzzles, or language practice matched to their stage.
 
 ### Parent PIN isolation before settings or purchases
 A child can browse their assigned shelf freely without bumping into billing cards, external web destinations, or account configuration. Entering parent settings requires the grown-up PIN set by the account holder.
 
 ### Age-tier boundaries on every device
-On `Koydo Sprouts` (ages 2 to 5) and `Koydo Kids`, public study rooms, unmoderated chats, and social feeds do not exist. Children stay inside calm guided lessons and stories, while adult exam tools (`Koydo Matura` at `maturka.app`) and adult language courses (`16+` at `lingua.koydo.app`) live on separate age-appropriate surfaces.
+On `Koydo Sprouts` (ages 2 to 5) and `Koydo Kids`, public study rooms, unmoderated chats, and social feeds do not exist. Children stay inside calm guided lessons and stories, while adult exam tools (`Koydo Matura` at `maturka.app`) and adult language courses (`16+` at `koydo.school/tutors`) live on separate age-appropriate surfaces.
 
 ### Clear privacy controls and data export
 Parents can review, export, or request deletion of child activity data and review full COPPA/privacy notices directly through [`koydo.app/legal`](https://koydo.app/legal). To preview the experience right now, open today's free offline audio story with zero sign-in at [`sprouts.koydo.app/stories`](https://sprouts.koydo.app/stories).

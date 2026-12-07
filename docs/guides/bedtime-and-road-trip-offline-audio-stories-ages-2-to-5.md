@@ -25,7 +25,7 @@ Zero ads. Koydo Sprouts runs completely commercial-free so loud jingles never in
 
 ### Can families expand beyond the free story preview?
 
-Yes. Parents ready for the full library across multiple children can compare plans openly at app.koydo.app/pricing, including the $17/month Koydo Family plan for up to 6 kids.
+Yes. Parents ready for the full library across multiple children can compare plans openly at koydo.school/early-learning, including the $17/month Koydo Family plan for up to 6 kids.
 
 ---
 

@@ -8,7 +8,7 @@ Independent language teachers do the hardest instructional work on the internet:
 With **`Koydo Lingua Teach Pro`** (`$19/month` flat software, transparent seat bands for multi-teacher teams starting at `5` seats), Koydo takes **`0%` commission** on direct students and never intercepts your teaching income.
 
 ### Built for calm `16+` adult instruction
-Instead of sending homework links scattered across five chat threads, pair your live sessions with clean native-language grammar notes and structured practice across [`lingua.koydo.app`](https://lingua.koydo.app) (`tutors.koydo.app`).
+Instead of sending homework links scattered across five chat threads, pair your live sessions with clean native-language grammar notes and structured practice across [`koydo.school/tutors`](https://koydo.school/tutors).
 
 ### Try `14` days free without handing over a card
 Explore the full educator workflow first on a `14`-day no-card trial, verify fit with your current adult roster, and switch only if it saves hours every week.

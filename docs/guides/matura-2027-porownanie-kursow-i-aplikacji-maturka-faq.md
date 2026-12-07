@@ -9,7 +9,7 @@ Uczniowie i rodzice przed maturą 2027 często wybierają między trzema rozwią
 | Czas jednej sesji | Spokojne `15 minut` dziennie | Zwykle wykłady po `60–120 minut` | `60 minut` w sztywnym terminie |
 | Zgodność z wymaganiami | Zadania dopasowane do wymagań CKE (język polski i matematyka) | Zależna od aktualizacji konkretnego kursu | Zależna od indywidualnych materiałów nauczyciela |
 | Darmowy test przed zakupem | Próbka w przeglądarce bez konta i bez karty | Zwykle wymaga rejestracji lub krótkiego nagrania | Pierwsza lekcja zwykle pełnopłatna |
-| Cena i forma rozliczenia | `69 zł/mies.` albo jednorazowy prezent `219,99 zł` do `4 stycznia` | Często kilkaset lub ponad tysiąc złotych za pakiet | Płatność za każdą godzinę spotkania |
+| Cena i forma rozliczenia | `69 zł/mies.` albo jednorazowy prezent `219,99 zł` do `4 stycznia` (`164,99 zł` od `5 stycznia`) | Często kilkaset lub ponad tysiąc złotych za pakiet | Płatność za każdą godzinę spotkania |
 | Okres ważności i odnawianie | Prezent działa do `31 sierpnia 2027`, bez automatycznego odnawiania | Różne zasady dostępu po egzaminie w maju | Brak dostępu między lekcjami poza notatkami |
 | Obietnica wyniku | Brak obietnicy wyniku, liczy się systematyczna praca ucznia | Często hasła marketingowe o stuprocentowej zdawalności | Brak formalnej gwarancji wyniku |
 
@@ -22,7 +22,7 @@ Krótkie serie zadań łatwiej zmieścić między lekcjami w szkole niż dwugodz
 Zanim ktokolwiek zapłaci choćby złotówkę, może wejść na [`maturka.app`](https://maturka.app) i sprawdzić formę zadań w przeglądarce. Nie trzeba podawać adresu e-mail ani numeru karty, żeby ocenić, czy taki styl powtórek odpowiada maturzyście.
 
 ### Jednorazowy prezent za `219,99 zł` z kartą do druku
-Rodzice i dziadkowie szukający prezentu na święta lub początek roku mogą wybrać jednorazowy dostęp na [`maturka.app/prezent`](https://maturka.app/prezent). W promocji do `4 stycznia` kosztuje on `219,99 zł`, daje dostęp do materiałów aż do `31 sierpnia 2027` (obejmując również poprawki w sierpniu) i nie uruchamia żadnego automatycznego odnawiania. Co ważne, ważność prezentu startuje dopiero w momencie wpisania kodu z karty do druku. Dla osób wolących miesięczne rozliczenie dostępny jest plan `69 zł/mies.`
+Rodzice i dziadkowie szukający prezentu na święta lub początek roku mogą wybrać jednorazowy dostęp na [`maturka.app/prezent`](https://maturka.app/prezent). W promocji do `4 stycznia` kosztuje on `219,99 zł` (od `5 stycznia` `164,99 zł`), daje dostęp do materiałów aż do `31 sierpnia 2027` (obejmując również poprawki w sierpniu) i nie uruchamia żadnego automatycznego odnawiania. Co ważne, ważność prezentu startuje dopiero w momencie wpisania kodu z karty do druku. Dla osób wolących miesięczne rozliczenie dostępny jest plan `69 zł/mies.`
 
 ### Uczciwe podejście bez obietnicy wyniku
 Żadne narzędzie nie zda egzaminu za ucznia. `Koydo Matura` porządkuje codzienną pracę z zadaniami zgodnymi z wymaganiami CKE bez obietnicy wyniku, dając jasny rytm nauki od zimy aż do egzaminów w 2027 roku.
@@ -31,7 +31,7 @@ Rodzice i dziadkowie szukający prezentu na święta lub początek roku mogą wy
 
 ### Ile kosztuje korzystanie z maturka.app w 2026 i 2027 roku?
 
-Próbka zadań w przeglądarce jest bezpłatna i działa bez zakładania konta. Plan miesięczny kosztuje 69 zł/mies., a jednorazowy prezent na maturka.app/prezent kosztuje 219,99 zł w promocji do 4 stycznia.
+Próbka zadań w przeglądarce jest bezpłatna i działa bez zakładania konta. Plan miesięczny kosztuje 69 zł/mies., a jednorazowy prezent na maturka.app/prezent kosztuje 219,99 zł do 4 stycznia oraz 164,99 zł od 5 stycznia.
 
 ### Do kiedy działa jednorazowy dostęp prezentowy za 219,99 zł?
 

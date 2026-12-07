@@ -17,7 +17,7 @@ As finished pages go into a physical binder, parents check off daily progress on
 
 ### Does Koydo Homeschool run on phones or only on the web?
 
-Koydo Homeschool runs on the web at homeschool.koydo.app so parents and older learners have clean planning layouts, printable PDFs, and high-school transcript previews.
+Koydo Homeschool runs on the web at koydo.school/families so parents and older learners have clean planning layouts, printable PDFs, and high-school transcript previews.
 
 ### Can parents try planning before entering a credit card?
 

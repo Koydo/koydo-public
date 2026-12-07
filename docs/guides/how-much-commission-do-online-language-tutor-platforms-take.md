@@ -25,7 +25,7 @@ When a platform takes a quarter of your hourly rate, you have to charge students
 
 Independent educators keep more income when discovery and ongoing instruction live in separate buckets. Use referrals, search, social content, or directories only to meet new `16+` students, then run ongoing assignments and curriculum inside flat-fee software with zero per-hour cuts.
 
-- **`Koydo Lingua Teach Pro` (`$19/month`, `0%` commission):** Built for independent teachers working with `16+` adult students, with a `14`-day free trial and no credit card needed upfront (`lingua.koydo.app/for-educators`).
+- **`Koydo Lingua Teach Pro` (`$19/month`, `0%` commission):** Built for independent teachers working with `16+` adult students, with a `14`-day free trial and no credit card needed upfront (`koydo.school/tutors`).
 - **Multi-teacher school seat bands (`5+` seats):** `$15/seat` for `5` to `99` seats, `$11/seat` for `100` to `499` seats, and `$8/seat` for `500+` seats.
 - **Learner companion (`Koydo Lingua Premium`, `$9/month` or `$90/year`):** Gives `16+` learners menus and grammar notes in their own native language, honest depth labels across `50+` languages, and a free placement check at [`lingua.koydo.app/placement-test`](https://lingua.koydo.app/placement-test).
 

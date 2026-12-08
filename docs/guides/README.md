@@ -49,11 +49,15 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 
 - [Matura 2027: 15 minut dziennie zamiast maratonu w niedzielę](./matura-2027-15-minut-dziennie-bez-niedzielnego-maratonu.md) ([Web version](https://koydo.app/blog/matura-2027-15-minut-dziennie-bez-niedzielnego-maratonu))
 - [Matura 2027: harmonogram powtórek styczeń–maj i plan rodzica](./matura-2027-harmonogram-powtorek-styczen-maj-plan-rodzica.md) ([Web version](https://koydo.app/blog/matura-2027-harmonogram-powtorek-styczen-maj-plan-rodzica))
+- [Matura 2027: jak pracować z arkuszami CKE po 15 minut dziennie krok po kroku](./matura-2027-jak-pracowac-z-arkuszami-cke-krok-po-kroku.md) ([Web version](https://koydo.app/blog/matura-2027-jak-pracowac-z-arkuszami-cke-krok-po-kroku))
 - [Matura 2027: plan powtórek z polskiego i matematyki na ferie zimowe](./matura-2027-jezyk-polski-i-matematyka-plan-na-ferie-zimowe.md) ([Web version](https://koydo.app/blog/matura-2027-jezyk-polski-i-matematyka-plan-na-ferie-zimowe))
 - [Matura 2027: kalkulator powtórek po 15 minut dziennie i harmonogram pracy](./matura-2027-kalkulator-powtorek-15-minut-poradnik.md) ([Web version](https://koydo.app/blog/matura-2027-kalkulator-powtorek-15-minut-poradnik))
 - [Matura 2027 z matematyki podstawowej: plan powtórek dział po dziale i praca z arkuszami CKE](./matura-2027-matematyka-podstawowa-plan-powtorek-i-arkusze-cke.md) ([Web version](https://koydo.app/blog/matura-2027-matematyka-podstawowa-plan-powtorek-i-arkusze-cke))
+- [Matura 2027 z matematyki: tablice wzorów i najczęstsze pułapki w zadaniach](./matura-2027-matematyka-wzory-i-najczestsze-bledy.md) ([Web version](https://koydo.app/blog/matura-2027-matematyka-wzory-i-najczestsze-bledy))
 - [Matura 2027: tygodniowy plan powtórek od stycznia do maja w cenie 164,99 zł](./matura-2027-od-stycznia-do-maja-plan-tygodniowy-164-99.md) ([Web version](https://koydo.app/blog/matura-2027-od-stycznia-do-maja-plan-tygodniowy-164-99))
+- [Matura 2027 z języka polskiego: struktura rozprawki i argumentacja krok po kroku](./matura-2027-polski-rozprawka-struktura-i-argumentacja.md) ([Web version](https://koydo.app/blog/matura-2027-polski-rozprawka-struktura-i-argumentacja))
 - [Matura 2027: porównanie kursów, aplikacji i FAQ maturka.app](./matura-2027-porownanie-kursow-i-aplikacji-maturka-faq.md) ([Web version](https://koydo.app/blog/matura-2027-porownanie-kursow-i-aplikacji-maturka-faq))
+- [Spokojna nauka do matury 2027 w domu: plan dla ucznia i rodzica na wiosnę](./matura-2027-spokojna-nauka-w-domu-plan-na-ostatnie-miesiace.md) ([Web version](https://koydo.app/blog/matura-2027-spokojna-nauka-w-domu-plan-na-ostatnie-miesiace))
 
 ## Official Links
 

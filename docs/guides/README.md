@@ -20,7 +20,9 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 
 ## Homeschool, Co-Op & School Privacy Checklists
 
+- [California Homeschool PSA and Attendance Log Guide for Parents (2027)](./california-homeschool-psa-and-attendance-log-guide-2027.md) ([Web version](https://koydo.app/blog/california-homeschool-psa-and-attendance-log-guide-2027))
 - [ESA, TEFA, and ClassWallet Homeschool Reimbursement Checklist for 2027](./esa-tefa-classwallet-homeschool-reimbursement-checklist-2027.md) ([Web version](https://koydo.app/blog/esa-tefa-classwallet-homeschool-reimbursement-checklist-2027))
+- [Florida Homeschool Annual Evaluation and Portfolio Guide (2027)](./florida-homeschool-annual-evaluation-and-portfolio-guide-2027.md) ([Web version](https://koydo.app/blog/florida-homeschool-annual-evaluation-and-portfolio-guide-2027))
 - [Homeschool High School Transcript and Credits Guide for 2027](./homeschool-high-school-transcript-and-credits-guide-2027.md) ([Web version](https://koydo.app/blog/homeschool-high-school-transcript-and-credits-guide-2027))
 - [Mid-year homeschool switch checklist for January 2027](./homeschool-mid-year-switch-checklist-january-2027.md) ([Web version](https://koydo.app/blog/homeschool-mid-year-switch-checklist-january-2027))
 - [Homeschool transcript and GPA guide for high school parents](./homeschool-transcript-and-gpa-guide-for-high-school-parents.md) ([Web version](https://koydo.app/blog/homeschool-transcript-and-gpa-guide-for-high-school-parents))
@@ -31,6 +33,7 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [Pairing short web lessons with printable paper workbooks at home](./pairing-short-web-lessons-with-printable-paper-workbooks.md) ([Web version](https://koydo.app/blog/pairing-short-web-lessons-with-printable-paper-workbooks))
 - [School and co-op privacy checklist: FERPA, COPPA, and clear terms](./school-and-coop-privacy-checklist-ferpa-coppa-clear-terms.md) ([Web version](https://koydo.app/blog/school-and-coop-privacy-checklist-ferpa-coppa-clear-terms))
 - [Checking state homeschool requirements using official primary sources](./state-homeschool-requirements-using-official-primary-sources.md) ([Web version](https://koydo.app/blog/state-homeschool-requirements-using-official-primary-sources))
+- [Texas Homeschool Attendance and Portfolio Record Guide for Parents (2027)](./texas-homeschool-attendance-and-portfolio-record-guide-2027.md) ([Web version](https://koydo.app/blog/texas-homeschool-attendance-and-portfolio-record-guide-2027))
 - [Texas TEFA and US state ESA homeschool calendar and planning guide for 2027](./texas-tefa-and-esa-homeschool-guide-2027.md) ([Web version](https://koydo.app/blog/texas-tefa-and-esa-homeschool-guide-2027))
 - [The 20-minute January homeschool reset without buying more workbooks](./the-20-minute-january-homeschool-reset-guide.md) ([Web version](https://koydo.app/blog/the-20-minute-january-homeschool-reset-guide))
 - [US state homeschool hours calculator and compliance planning guide (2027)](./us-state-homeschool-hours-calculator-guide-2027.md) ([Web version](https://koydo.app/blog/us-state-homeschool-hours-calculator-guide-2027))

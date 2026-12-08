@@ -17,6 +17,7 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [Inside Koydo parent controls: PIN gates, age isolation, and default-off Everyday Tutor](./inside-koydo-parent-controls-pin-and-ai-receipts.md) ([Web version](https://koydo.app/blog/inside-koydo-parent-controls-pin-and-ai-receipts))
 - [Inspecting and deleting learning memory data in Koydo](./inspecting-and-deleting-learning-memory-in-koydo.md) ([Web version](https://koydo.app/blog/inspecting-and-deleting-learning-memory-in-koydo))
 - [Koydo Tablets Care Guide: Battery Habits, Comfortable Reading, and Offline Travel Packs](./koydo-tablets-battery-screen-comfort-offline-travel-care-2027.md) ([Web version](https://koydo.app/blog/koydo-tablets-battery-screen-comfort-offline-travel-care-2027))
+- [Word Roots and Systematic Phonics: How Parents Help Grades 1-5 Decode Big Words](./morphemes-and-systematic-phonics-early-reading-guide-parents-2027.md) ([Web version](https://koydo.app/blog/morphemes-and-systematic-phonics-early-reading-guide-parents-2027))
 - [Multi-Child Tablet Setup Checklist Before Holiday Trips and Family Visits](./multi-child-tablet-profiles-holiday-travel-checklist-2027.md) ([Web version](https://koydo.app/blog/multi-child-tablet-profiles-holiday-travel-checklist-2027))
 - [Why children's learning apps should skip streak guilt and noise](./why-childrens-learning-apps-should-skip-streak-guilt.md) ([Web version](https://koydo.app/blog/why-childrens-learning-apps-should-skip-streak-guilt))
 
@@ -41,6 +42,7 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [Texas TEFA and US state ESA homeschool calendar and planning guide for 2027](./texas-tefa-and-esa-homeschool-guide-2027.md) ([Web version](https://koydo.app/blog/texas-tefa-and-esa-homeschool-guide-2027))
 - [The 20-minute January homeschool reset without buying more workbooks](./the-20-minute-january-homeschool-reset-guide.md) ([Web version](https://koydo.app/blog/the-20-minute-january-homeschool-reset-guide))
 - [US state homeschool hours calculator and compliance planning guide (2027)](./us-state-homeschool-hours-calculator-guide-2027.md) ([Web version](https://koydo.app/blog/us-state-homeschool-hours-calculator-guide-2027))
+- [When Your Child Knows the Answer Out Loud But Freezes Writing It Down](./when-your-child-knows-the-answer-but-freezes-writing-it-down-2027.md) ([Web version](https://koydo.app/blog/when-your-child-knows-the-answer-but-freezes-writing-it-down-2027))
 
 ## Language Learning & Independent Tutors
 

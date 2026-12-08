@@ -16,6 +16,8 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [How to evaluate kid-safe learning apps without guessing](./how-to-evaluate-kid-safe-learning-apps.md) ([Web version](https://koydo.app/blog/how-to-evaluate-kid-safe-learning-apps))
 - [Inside Koydo parent controls: PIN gates, age isolation, and default-off Everyday Tutor](./inside-koydo-parent-controls-pin-and-ai-receipts.md) ([Web version](https://koydo.app/blog/inside-koydo-parent-controls-pin-and-ai-receipts))
 - [Inspecting and deleting learning memory data in Koydo](./inspecting-and-deleting-learning-memory-in-koydo.md) ([Web version](https://koydo.app/blog/inspecting-and-deleting-learning-memory-in-koydo))
+- [Koydo Tablets Care Guide: Battery Habits, Comfortable Reading, and Offline Travel Packs](./koydo-tablets-battery-screen-comfort-offline-travel-care-2027.md) ([Web version](https://koydo.app/blog/koydo-tablets-battery-screen-comfort-offline-travel-care-2027))
+- [Multi-Child Tablet Setup Checklist Before Holiday Trips and Family Visits](./multi-child-tablet-profiles-holiday-travel-checklist-2027.md) ([Web version](https://koydo.app/blog/multi-child-tablet-profiles-holiday-travel-checklist-2027))
 - [Why children's learning apps should skip streak guilt and noise](./why-childrens-learning-apps-should-skip-streak-guilt.md) ([Web version](https://koydo.app/blog/why-childrens-learning-apps-should-skip-streak-guilt))
 
 ## Homeschool, Co-Op & School Privacy Checklists
@@ -41,7 +43,9 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 ## Language Learning & Independent Tutors
 
 - [Choosing a language app for teens (16+) and adults: native menus and depth honesty](./choosing-a-language-app-for-teens-16-plus-and-adults.md) ([Web version](https://koydo.app/blog/choosing-a-language-app-for-teens-16-plus-and-adults))
+- [How Small Language Schools and Tutors Run Corporate 16+ Training With Flat-Rate Seat Pricing](./corporate-language-training-setup-independent-tutors-2027.md) ([Web version](https://koydo.app/blog/corporate-language-training-setup-independent-tutors-2027))
 - [How much commission do online language tutor platforms take?](./how-much-commission-do-online-language-tutor-platforms-take.md) ([Web version](https://koydo.app/blog/how-much-commission-do-online-language-tutor-platforms-take))
+- [How Independent ESL Tutors Build a 10-Student Adult Roster Without Paying 20% Commission](./independent-esl-tutor-first-10-adult-students-zero-commission-2027.md) ([Web version](https://koydo.app/blog/independent-esl-tutor-first-10-adult-students-zero-commission-2027))
 - [Independent Language Tutor 0% Commission Business Guide for 2027](./independent-language-tutor-0-percent-commission-business-guide-2027.md) ([Web version](https://koydo.app/blog/independent-language-tutor-0-percent-commission-business-guide-2027))
 - [Independent language tutors: flat $19/month software with 0% commission](./independent-language-tutors-keeping-100-percent-of-lesson-fees.md) ([Web version](https://koydo.app/blog/independent-language-tutors-keeping-100-percent-of-lesson-fees))
 - [Independent language tutor commission calculator guide (2027)](./independent-tutor-commission-calculator-guide-2027.md) ([Web version](https://koydo.app/blog/independent-tutor-commission-calculator-guide-2027))
@@ -52,6 +56,8 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 ## Matura 2027 (Polski i Matematyka, po polsku)
 
 - [Matura 2027: 15 minut dziennie zamiast maratonu w niedzielę](./matura-2027-15-minut-dziennie-bez-niedzielnego-maratonu.md) ([Web version](https://koydo.app/blog/matura-2027-15-minut-dziennie-bez-niedzielnego-maratonu))
+- [Matura 2027 z biologii i chemii: jak ćwiczyć arkusze bez chaotycznego zakuwania](./matura-2027-biologia-i-chemia-arkusze-cke-krok-po-kroku.md) ([Web version](https://koydo.app/blog/matura-2027-biologia-i-chemia-arkusze-cke-krok-po-kroku))
+- [Matura 2027 z geografii i WOS-u: spokojny plan powtórek krok po kroku](./matura-2027-geografia-i-wos-plan-powtorek.md) ([Web version](https://koydo.app/blog/matura-2027-geografia-i-wos-plan-powtorek))
 - [Matura 2027: harmonogram powtórek styczeń–maj i plan rodzica](./matura-2027-harmonogram-powtorek-styczen-maj-plan-rodzica.md) ([Web version](https://koydo.app/blog/matura-2027-harmonogram-powtorek-styczen-maj-plan-rodzica))
 - [Matura 2027: jak pracować z arkuszami CKE po 15 minut dziennie krok po kroku](./matura-2027-jak-pracowac-z-arkuszami-cke-krok-po-kroku.md) ([Web version](https://koydo.app/blog/matura-2027-jak-pracowac-z-arkuszami-cke-krok-po-kroku))
 - [Matura 2027: plan powtórek z polskiego i matematyki na ferie zimowe](./matura-2027-jezyk-polski-i-matematyka-plan-na-ferie-zimowe.md) ([Web version](https://koydo.app/blog/matura-2027-jezyk-polski-i-matematyka-plan-na-ferie-zimowe))

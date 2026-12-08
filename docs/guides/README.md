@@ -8,6 +8,7 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [Ad-Free iPad and Android Tablet Setup for Kids: Parent Guide for 2027](./ad-free-ipad-and-android-tablet-setup-for-kids-parent-guide-2027.md) ([Web version](https://koydo.app/blog/ad-free-ipad-and-android-tablet-setup-for-kids-parent-guide-2027))
 - [Ad-free offline learning apps for long flights and road trips](./ad-free-offline-learning-apps-for-long-flights-and-road-trips.md) ([Web version](https://koydo.app/blog/ad-free-offline-learning-apps-for-long-flights-and-road-trips))
 - [Ad-free screen time rules for winter break travel and kids ages 2 to 8](./ad-free-screen-time-rules-winter-break-ages-2-to-8.md) ([Web version](https://koydo.app/blog/ad-free-screen-time-rules-winter-break-ages-2-to-8))
+- [How to Set Up an Ad-Free Family Tablet With a Parent PIN Before Giving It to Kids](./atelier-screen-ready-family-tablet-setup-guide.md) ([Web version](https://koydo.app/blog/atelier-screen-ready-family-tablet-setup-guide))
 - [Bedtime and road-trip offline audio stories for ages 2 to 5](./bedtime-and-road-trip-offline-audio-stories-ages-2-to-5.md) ([Web version](https://koydo.app/blog/bedtime-and-road-trip-offline-audio-stories-ages-2-to-5))
 - [Comparing ad-free family learning apps and parent controls for 2027](./comparing-ad-free-family-learning-apps-parent-controls-2027.md) ([Web version](https://koydo.app/blog/comparing-ad-free-family-learning-apps-parent-controls-2027))
 - [Doozle: Screen-Free and Calm Logic Puzzles for Ages 4 to 12 (2027 Parent Guide)](./doozle-screen-free-and-calm-logic-puzzles-for-ages-4-to-12-2027.md) ([Web version](https://koydo.app/blog/doozle-screen-free-and-calm-logic-puzzles-for-ages-4-to-12-2027))
@@ -58,6 +59,7 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [Matura 2027 z języka polskiego: struktura rozprawki i argumentacja krok po kroku](./matura-2027-polski-rozprawka-struktura-i-argumentacja.md) ([Web version](https://koydo.app/blog/matura-2027-polski-rozprawka-struktura-i-argumentacja))
 - [Matura 2027: porównanie kursów, aplikacji i FAQ maturka.app](./matura-2027-porownanie-kursow-i-aplikacji-maturka-faq.md) ([Web version](https://koydo.app/blog/matura-2027-porownanie-kursow-i-aplikacji-maturka-faq))
 - [Spokojna nauka do matury 2027 w domu: plan dla ucznia i rodzica na wiosnę](./matura-2027-spokojna-nauka-w-domu-plan-na-ostatnie-miesiace.md) ([Web version](https://koydo.app/blog/matura-2027-spokojna-nauka-w-domu-plan-na-ostatnie-miesiace))
+- [Plan powtórek maturalnych na 8 tygodni bez wypalenia i kar za przerwy](./plan-powtorek-maturalnych-8-tygodni-bez-wypalenia.md) ([Web version](https://koydo.app/blog/plan-powtorek-maturalnych-8-tygodni-bez-wypalenia))
 
 ## Official Links
 

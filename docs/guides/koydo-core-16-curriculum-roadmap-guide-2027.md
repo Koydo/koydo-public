@@ -25,7 +25,7 @@ Mathematics, English & Reading, Biology, Chemistry, Physics, Computer Science & 
 
 ### Can homeschool parents save printable copies of individual subject maps?
 
-Yes. Every subject offers a printable Light-Atelier roadmap view and direct link so parents and students can review milestones together.
+Yes. Every subject offers a printable curriculum roadmap view and direct link so parents and students can review milestones together.
 
 ---
 

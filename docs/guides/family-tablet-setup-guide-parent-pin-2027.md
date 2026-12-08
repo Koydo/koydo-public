@@ -22,4 +22,4 @@ Yes. Web purchases carry a full refund within 14 days of any charge (contact bil
 
 ---
 
-[Read on koydo.app](https://koydo.app/blog/atelier-screen-ready-family-tablet-setup-guide) | [Privacy & Legal](https://koydo.app/legal)
+[Read on koydo.app](https://koydo.app/blog/family-tablet-setup-guide-parent-pin-2027) | [Privacy & Legal](https://koydo.app/legal)

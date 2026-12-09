@@ -57,14 +57,14 @@ This repository will not include:
 
 ## Family Safety & Learning Guides
 
-Plain-language guides covering ad-free family controls, early reading, Doozle logic, homeschool planning, independent language tutors (16+), and Polish Matura prep live in [`docs/guides/README.md`](./docs/guides/README.md) (88 guides total).
+Plain-language guides covering ad-free family controls, early reading, Doozle logic, homeschool planning, independent language tutors (16+), and Polish Matura prep live in [`docs/guides/README.md`](./docs/guides/README.md) (94 guides total).
 
 | Category | Language | Guides | Public Destination |
 | --- | --- | --- | --- |
-| Parents, Early Reading, Tablets & Safety | EN | 21 | [docs/guides/README.md#family-learning-parent-controls--offline-audio](./docs/guides/README.md#family-learning-parent-controls--offline-audio) |
-| Homeschool, US State Laws & Co-Ops | EN | 30 | [docs/guides/README.md#homeschool-co-op--school-privacy-checklists](./docs/guides/README.md#homeschool-co-op--school-privacy-checklists) |
-| Adult Language & Independent Tutors (16+) | EN | 15 | [docs/guides/README.md#language-learning--independent-tutors](./docs/guides/README.md#language-learning--independent-tutors) |
-| Polish Matura 2027 (100% po polsku) | PL | 22 | [docs/guides/README.md#matura-2027-polski-i-matematyka-po-polsku](./docs/guides/README.md#matura-2027-polski-i-matematyka-po-polsku) |
+| Parents, Early Reading, Tablets & Safety | EN | 22 | [docs/guides/README.md#family-learning-parent-controls--offline-audio](./docs/guides/README.md#family-learning-parent-controls--offline-audio) |
+| Homeschool, US State Laws & Co-Ops | EN | 32 | [docs/guides/README.md#homeschool-co-op--school-privacy-checklists](./docs/guides/README.md#homeschool-co-op--school-privacy-checklists) |
+| Adult Language & Independent Tutors (16+) | EN | 16 | [docs/guides/README.md#language-learning--independent-tutors](./docs/guides/README.md#language-learning--independent-tutors) |
+| Polish Matura 2027 (100% po polsku) | PL | 24 | [docs/guides/README.md#matura-2027-polski-i-matematyka-po-polsku](./docs/guides/README.md#matura-2027-polski-i-matematyka-po-polsku) |
 
 ## Status
 

@@ -10,6 +10,7 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [Ad-free screen time rules for winter break travel and kids ages 2 to 8](./ad-free-screen-time-rules-winter-break-ages-2-to-8.md) ([Web version](https://koydo.app/blog/ad-free-screen-time-rules-winter-break-ages-2-to-8))
 - [Bedtime and road-trip offline audio stories for ages 2 to 5](./bedtime-and-road-trip-offline-audio-stories-ages-2-to-5.md) ([Web version](https://koydo.app/blog/bedtime-and-road-trip-offline-audio-stories-ages-2-to-5))
 - [Comparing ad-free family learning apps and parent controls for 2027](./comparing-ad-free-family-learning-apps-parent-controls-2027.md) ([Web version](https://koydo.app/blog/comparing-ad-free-family-learning-apps-parent-controls-2027))
+- [Pure Logic Play Without Timers or Ad Bait: Inside Doozle for Ages 4 to 12](./doozle-pattern-puzzles-without-timers-or-ad-bait-2027.md) ([Web version](https://koydo.app/blog/doozle-pattern-puzzles-without-timers-or-ad-bait-2027))
 - [Doozle: Screen-Free and Calm Logic Puzzles for Ages 4 to 12 (2027 Parent Guide)](./doozle-screen-free-and-calm-logic-puzzles-for-ages-4-to-12-2027.md) ([Web version](https://koydo.app/blog/doozle-screen-free-and-calm-logic-puzzles-for-ages-4-to-12-2027))
 - [Family app safety scorecard: 10 checks for parent-PIN and ad-free kids tablets](./family-app-safety-scorecard-parent-checklist-2027.md) ([Web version](https://koydo.app/blog/family-app-safety-scorecard-parent-checklist-2027))
 - [How to Set Up an Ad-Free Family Tablet With a Parent PIN Before Giving It to Kids](./family-tablet-setup-guide-parent-pin-2027.md) ([Web version](https://koydo.app/blog/family-tablet-setup-guide-parent-pin-2027))
@@ -19,6 +20,7 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [Koydo Tablets Care Guide: Battery Habits, Comfortable Reading, and Offline Travel Packs](./koydo-tablets-battery-screen-comfort-offline-travel-care-2027.md) ([Web version](https://koydo.app/blog/koydo-tablets-battery-screen-comfort-offline-travel-care-2027))
 - [Word Roots and Systematic Phonics: How Parents Help Grades 1-5 Decode Big Words](./morphemes-and-systematic-phonics-early-reading-guide-parents-2027.md) ([Web version](https://koydo.app/blog/morphemes-and-systematic-phonics-early-reading-guide-parents-2027))
 - [Multi-Child Tablet Setup Checklist Before Holiday Trips and Family Visits](./multi-child-tablet-profiles-holiday-travel-checklist-2027.md) ([Web version](https://koydo.app/blog/multi-child-tablet-profiles-holiday-travel-checklist-2027))
+- [How to Teach Kids Deductive Reasoning Step by Step at Home (Ages 4-12)](./teaching-kids-deductive-reasoning-step-by-step-2027.md) ([Web version](https://koydo.app/blog/teaching-kids-deductive-reasoning-step-by-step-2027))
 - [Why children's learning apps should skip streak guilt and noise](./why-childrens-learning-apps-should-skip-streak-guilt.md) ([Web version](https://koydo.app/blog/why-childrens-learning-apps-should-skip-streak-guilt))
 
 ## Homeschool, Co-Op & School Privacy Checklists
@@ -50,6 +52,7 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 
 ## Language Learning & Independent Tutors
 
+- [Adult 16+ Pronunciation Habit Stacking: A 15-Minute Daily Speaking Routine](./adult-language-pronunciation-habit-stacking-15-minutes-2027.md) ([Web version](https://koydo.app/blog/adult-language-pronunciation-habit-stacking-15-minutes-2027))
 - [Choosing a language app for teens (16+) and adults: native menus and depth honesty](./choosing-a-language-app-for-teens-16-plus-and-adults.md) ([Web version](https://koydo.app/blog/choosing-a-language-app-for-teens-16-plus-and-adults))
 - [How Small Language Schools and Tutors Run Corporate 16+ Training With Flat-Rate Seat Pricing](./corporate-language-training-setup-independent-tutors-2027.md) ([Web version](https://koydo.app/blog/corporate-language-training-setup-independent-tutors-2027))
 - [How much commission do online language tutor platforms take?](./how-much-commission-do-online-language-tutor-platforms-take.md) ([Web version](https://koydo.app/blog/how-much-commission-do-online-language-tutor-platforms-take))
@@ -60,6 +63,7 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [Koydo Lingua Teach Pro vs tutor marketplaces: flat $19/month with 0% commission](./koydo-lingua-teach-zero-commission-vs-tutor-marketplaces.md) ([Web version](https://koydo.app/blog/koydo-lingua-teach-zero-commission-vs-tutor-marketplaces))
 - [Independent language tutor teaching stack with 0% lesson commission in 2027](./language-tutor-independent-teaching-stack-zero-commission-2027.md) ([Web version](https://koydo.app/blog/language-tutor-independent-teaching-stack-zero-commission-2027))
 - [Preply vs italki vs Koydo Lingua Teach Pro: tutor commission math for 2027](./preply-vs-italki-vs-koydo-lingua-teach-pro-tutor-fees-2027.md) ([Web version](https://koydo.app/blog/preply-vs-italki-vs-koydo-lingua-teach-pro-tutor-fees-2027))
+- [Spanish and French False Friends Checklist for 16+ Adult Starters (2027)](./spanish-and-french-false-friends-adult-learners-guide-2027.md) ([Web version](https://koydo.app/blog/spanish-and-french-false-friends-adult-learners-guide-2027))
 
 ## Matura 2027 (Polski i Matematyka, po polsku)
 
@@ -69,7 +73,9 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [Matura 2027: harmonogram powtórek styczeń–maj i plan rodzica](./matura-2027-harmonogram-powtorek-styczen-maj-plan-rodzica.md) ([Web version](https://koydo.app/blog/matura-2027-harmonogram-powtorek-styczen-maj-plan-rodzica))
 - [Matura 2027: jak pracować z arkuszami CKE po 15 minut dziennie krok po kroku](./matura-2027-jak-pracowac-z-arkuszami-cke-krok-po-kroku.md) ([Web version](https://koydo.app/blog/matura-2027-jak-pracowac-z-arkuszami-cke-krok-po-kroku))
 - [Matura 2027: plan powtórek z polskiego i matematyki na ferie zimowe](./matura-2027-jezyk-polski-i-matematyka-plan-na-ferie-zimowe.md) ([Web version](https://koydo.app/blog/matura-2027-jezyk-polski-i-matematyka-plan-na-ferie-zimowe))
+- [Matura 2027 z języka polskiego: motyw i argumentacja w rozprawce krok po kroku](./matura-2027-jezyk-polski-motyw-i-argumentacja-rozprawki.md) ([Web version](https://koydo.app/blog/matura-2027-jezyk-polski-motyw-i-argumentacja-rozprawki))
 - [Matura 2027: kalkulator powtórek po 15 minut dziennie i harmonogram pracy](./matura-2027-kalkulator-powtorek-15-minut-poradnik.md) ([Web version](https://koydo.app/blog/matura-2027-kalkulator-powtorek-15-minut-poradnik))
+- [Matura 2027 z matematyki podstawowej: spokojny plan na pewniaki egzaminacyjne](./matura-2027-matematyka-podstawowa-pewniaki-cke-plan.md) ([Web version](https://koydo.app/blog/matura-2027-matematyka-podstawowa-pewniaki-cke-plan))
 - [Matura 2027 z matematyki podstawowej: plan powtórek dział po dziale i praca z arkuszami CKE](./matura-2027-matematyka-podstawowa-plan-powtorek-i-arkusze-cke.md) ([Web version](https://koydo.app/blog/matura-2027-matematyka-podstawowa-plan-powtorek-i-arkusze-cke))
 - [Matura 2027 z matematyki: tablice wzorów i najczęstsze pułapki w zadaniach](./matura-2027-matematyka-wzory-i-najczestsze-bledy.md) ([Web version](https://koydo.app/blog/matura-2027-matematyka-wzory-i-najczestsze-bledy))
 - [Matura 2027: tygodniowy plan powtórek od stycznia do maja w cenie 164,99 zł](./matura-2027-od-stycznia-do-maja-plan-tygodniowy-164-99.md) ([Web version](https://koydo.app/blog/matura-2027-od-stycznia-do-maja-plan-tygodniowy-164-99))

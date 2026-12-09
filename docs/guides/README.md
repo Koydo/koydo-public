@@ -2,6 +2,15 @@
 
 Plain-language guides for parents, homeschool families, co-ops, language tutors, and Polish Matura students. Every guide mirrors the published article on [koydo.app](https://koydo.app/blog) with step-by-step checklists, direct pricing facts, and verified primary-source references.
 
+## Directory Overview
+
+| Category | Language | Guides | Primary Section |
+| --- | --- | --- | --- |
+| Parents, Early Reading & Doozle Logic | EN | 20 | [Family Learning, Parent Controls & Offline Audio](#family-learning-parent-controls--offline-audio) |
+| Homeschool, US State Rules & Co-Ops | EN | 28 | [Homeschool, Co-Op & School Privacy Checklists](#homeschool-co-op--school-privacy-checklists) |
+| Independent Language Tutors (16+) | EN | 14 | [Language Learning & Independent Tutors](#language-learning--independent-tutors) |
+| Matura 2027 (Arkusze i Plan Powtórek) | PL | 20 | [Matura 2027 (Polski i Matematyka, po polsku)](#matura-2027-polski-i-matematyka-po-polsku) |
+
 ## Family Learning, Parent Controls & Offline Audio
 
 - [Ad-free early learning apps for ages 2 to 8: parent checklist for 2027](./ad-free-early-learning-apps-ages-2-to-8-parent-guide-2027.md) ([Web version](https://koydo.app/blog/ad-free-early-learning-apps-ages-2-to-8-parent-guide-2027))
@@ -18,7 +27,9 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [Inside Koydo parent controls: PIN gates, age isolation, and default-off Everyday Tutor](./inside-koydo-parent-controls-pin-and-ai-receipts.md) ([Web version](https://koydo.app/blog/inside-koydo-parent-controls-pin-and-ai-receipts))
 - [Inspecting and deleting learning memory data in Koydo](./inspecting-and-deleting-learning-memory-in-koydo.md) ([Web version](https://koydo.app/blog/inspecting-and-deleting-learning-memory-in-koydo))
 - [Koydo Tablets Care Guide: Battery Habits, Comfortable Reading, and Offline Travel Packs](./koydo-tablets-battery-screen-comfort-offline-travel-care-2027.md) ([Web version](https://koydo.app/blog/koydo-tablets-battery-screen-comfort-offline-travel-care-2027))
+- [Koydo Learning Tablet vs. Using Your Own Tablet: Parent FAQ (2027)](./koydo-tablets-purchase-vs-monthly-plan-parent-faq-2027.md) ([Web version](https://koydo.app/blog/koydo-tablets-purchase-vs-monthly-plan-parent-faq-2027))
 - [Word Roots and Systematic Phonics: How Parents Help Grades 1-5 Decode Big Words](./morphemes-and-systematic-phonics-early-reading-guide-parents-2027.md) ([Web version](https://koydo.app/blog/morphemes-and-systematic-phonics-early-reading-guide-parents-2027))
+- [One Parent PIN Across Ages 2 to 12: Calm Multi-Child Tablet Routines (2027)](./multi-age-family-study-routine-one-parent-pin-2027.md) ([Web version](https://koydo.app/blog/multi-age-family-study-routine-one-parent-pin-2027))
 - [Multi-Child Tablet Setup Checklist Before Holiday Trips and Family Visits](./multi-child-tablet-profiles-holiday-travel-checklist-2027.md) ([Web version](https://koydo.app/blog/multi-child-tablet-profiles-holiday-travel-checklist-2027))
 - [How to Teach Kids Deductive Reasoning Step by Step at Home (Ages 4-12)](./teaching-kids-deductive-reasoning-step-by-step-2027.md) ([Web version](https://koydo.app/blog/teaching-kids-deductive-reasoning-step-by-step-2027))
 - [Why children's learning apps should skip streak guilt and noise](./why-childrens-learning-apps-should-skip-streak-guilt.md) ([Web version](https://koydo.app/blog/why-childrens-learning-apps-should-skip-streak-guilt))
@@ -67,9 +78,7 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [Independent language tutors: flat $19/month software with 0% commission](./independent-language-tutors-keeping-100-percent-of-lesson-fees.md) ([Web version](https://koydo.app/blog/independent-language-tutors-keeping-100-percent-of-lesson-fees))
 - [Independent language tutor commission calculator guide (2027)](./independent-tutor-commission-calculator-guide-2027.md) ([Web version](https://koydo.app/blog/independent-tutor-commission-calculator-guide-2027))
 - [Koydo Lingua Teach Pro vs tutor marketplaces: flat $19/month with 0% commission](./koydo-lingua-teach-zero-commission-vs-tutor-marketplaces.md) ([Web version](https://koydo.app/blog/koydo-lingua-teach-zero-commission-vs-tutor-marketplaces))
-- [Koydo Learning Tablet vs. Using Your Own Tablet: Parent FAQ (2027)](./koydo-tablets-purchase-vs-monthly-plan-parent-faq-2027.md) ([Web version](https://koydo.app/blog/koydo-tablets-purchase-vs-monthly-plan-parent-faq-2027))
 - [Independent language tutor teaching stack with 0% lesson commission in 2027](./language-tutor-independent-teaching-stack-zero-commission-2027.md) ([Web version](https://koydo.app/blog/language-tutor-independent-teaching-stack-zero-commission-2027))
-- [One Parent PIN Across Ages 2 to 12: Calm Multi-Child Tablet Routines (2027)](./multi-age-family-study-routine-one-parent-pin-2027.md) ([Web version](https://koydo.app/blog/multi-age-family-study-routine-one-parent-pin-2027))
 - [Preply vs italki vs Koydo Lingua Teach Pro: tutor commission math for 2027](./preply-vs-italki-vs-koydo-lingua-teach-pro-tutor-fees-2027.md) ([Web version](https://koydo.app/blog/preply-vs-italki-vs-koydo-lingua-teach-pro-tutor-fees-2027))
 - [Spanish and French False Friends Checklist for 16+ Adult Starters (2027)](./spanish-and-french-false-friends-adult-learners-guide-2027.md) ([Web version](https://koydo.app/blog/spanish-and-french-false-friends-adult-learners-guide-2027))
 

@@ -26,6 +26,7 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 ## Homeschool, Co-Op & School Privacy Checklists
 
 - [California Homeschool PSA and Attendance Log Guide for Parents (2027)](./california-homeschool-psa-and-attendance-log-guide-2027.md) ([Web version](https://koydo.app/blog/california-homeschool-psa-and-attendance-log-guide-2027))
+- [Colorado and Washington Homeschool Notice and Assessment Basics (2027)](./colorado-and-washington-homeschool-record-guide-2027.md) ([Web version](https://koydo.app/blog/colorado-and-washington-homeschool-record-guide-2027))
 - [ESA, TEFA, and ClassWallet Homeschool Reimbursement Checklist for 2027](./esa-tefa-classwallet-homeschool-reimbursement-checklist-2027.md) ([Web version](https://koydo.app/blog/esa-tefa-classwallet-homeschool-reimbursement-checklist-2027))
 - [Florida Homeschool Annual Evaluation and Portfolio Guide (2027)](./florida-homeschool-annual-evaluation-and-portfolio-guide-2027.md) ([Web version](https://koydo.app/blog/florida-homeschool-annual-evaluation-and-portfolio-guide-2027))
 - [Georgia Homeschool Declaration of Intent, 180-Day Log, and Progress Report Guide (2027)](./georgia-homeschool-declaration-and-attendance-guide-2027.md) ([Web version](https://koydo.app/blog/georgia-homeschool-declaration-and-attendance-guide-2027))
@@ -38,6 +39,7 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [Koydo Specialized-20 curriculum guide: electives, sciences, and pre-professional paths](./koydo-specialized-20-electives-curriculum-guide-2027.md) ([Web version](https://koydo.app/blog/koydo-specialized-20-electives-curriculum-guide-2027))
 - [Michigan and Wisconsin Homeschool Requirements and Record Habits (2027)](./michigan-and-wisconsin-homeschool-record-guide-2027.md) ([Web version](https://koydo.app/blog/michigan-and-wisconsin-homeschool-record-guide-2027))
 - [Software checklist for microschools and homeschool co-ops in 2027](./microschool-and-homeschool-coop-software-guide-2027.md) ([Web version](https://koydo.app/blog/microschool-and-homeschool-coop-software-guide-2027))
+- [New Jersey and Massachusetts Homeschool Law and Approval Basics (2027)](./new-jersey-and-massachusetts-homeschool-record-guide-2027.md) ([Web version](https://koydo.app/blog/new-jersey-and-massachusetts-homeschool-record-guide-2027))
 - [New York Homeschool IHIP and Quarterly Report Record Guide for Parents (2027)](./new-york-homeschool-ihip-quarterly-report-guide-2027.md) ([Web version](https://koydo.app/blog/new-york-homeschool-ihip-quarterly-report-guide-2027))
 - [North Carolina Homeschool DNPE Notice of Intent, Attendance, and Annual Testing Guide (2027)](./north-carolina-homeschool-dnpe-notice-and-testing-guide-2027.md) ([Web version](https://koydo.app/blog/north-carolina-homeschool-dnpe-notice-and-testing-guide-2027))
 - [Ohio Homeschool Exemption Notification and Six-Subject Record Guide (2027)](./ohio-homeschool-notification-and-assessment-guide-2027.md) ([Web version](https://koydo.app/blog/ohio-homeschool-notification-and-assessment-guide-2027))
@@ -65,7 +67,9 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 - [Independent language tutors: flat $19/month software with 0% commission](./independent-language-tutors-keeping-100-percent-of-lesson-fees.md) ([Web version](https://koydo.app/blog/independent-language-tutors-keeping-100-percent-of-lesson-fees))
 - [Independent language tutor commission calculator guide (2027)](./independent-tutor-commission-calculator-guide-2027.md) ([Web version](https://koydo.app/blog/independent-tutor-commission-calculator-guide-2027))
 - [Koydo Lingua Teach Pro vs tutor marketplaces: flat $19/month with 0% commission](./koydo-lingua-teach-zero-commission-vs-tutor-marketplaces.md) ([Web version](https://koydo.app/blog/koydo-lingua-teach-zero-commission-vs-tutor-marketplaces))
+- [Koydo Learning Tablet vs. Using Your Own Tablet: Parent FAQ (2027)](./koydo-tablets-purchase-vs-monthly-plan-parent-faq-2027.md) ([Web version](https://koydo.app/blog/koydo-tablets-purchase-vs-monthly-plan-parent-faq-2027))
 - [Independent language tutor teaching stack with 0% lesson commission in 2027](./language-tutor-independent-teaching-stack-zero-commission-2027.md) ([Web version](https://koydo.app/blog/language-tutor-independent-teaching-stack-zero-commission-2027))
+- [One Parent PIN Across Ages 2 to 12: Calm Multi-Child Tablet Routines (2027)](./multi-age-family-study-routine-one-parent-pin-2027.md) ([Web version](https://koydo.app/blog/multi-age-family-study-routine-one-parent-pin-2027))
 - [Preply vs italki vs Koydo Lingua Teach Pro: tutor commission math for 2027](./preply-vs-italki-vs-koydo-lingua-teach-pro-tutor-fees-2027.md) ([Web version](https://koydo.app/blog/preply-vs-italki-vs-koydo-lingua-teach-pro-tutor-fees-2027))
 - [Spanish and French False Friends Checklist for 16+ Adult Starters (2027)](./spanish-and-french-false-friends-adult-learners-guide-2027.md) ([Web version](https://koydo.app/blog/spanish-and-french-false-friends-adult-learners-guide-2027))
 
@@ -73,9 +77,11 @@ Plain-language guides for parents, homeschool families, co-ops, language tutors,
 
 - [Matura 2027: 15 minut dziennie zamiast maratonu w niedzielę](./matura-2027-15-minut-dziennie-bez-niedzielnego-maratonu.md) ([Web version](https://koydo.app/blog/matura-2027-15-minut-dziennie-bez-niedzielnego-maratonu))
 - [Matura 2027 z biologii i chemii: jak ćwiczyć arkusze bez chaotycznego zakuwania](./matura-2027-biologia-i-chemia-arkusze-cke-krok-po-kroku.md) ([Web version](https://koydo.app/blog/matura-2027-biologia-i-chemia-arkusze-cke-krok-po-kroku))
+- [Matura 2027 z biologii i chemii rozszerzonej: plan nauki na studia medyczne](./matura-2027-biologia-i-chemia-rozszerzona-plan.md) ([Web version](https://koydo.app/blog/matura-2027-biologia-i-chemia-rozszerzona-plan))
 - [Matura 2027: fizyka i matematyka rozszerzona, spokojny plan tygodniowy](./matura-2027-fizyka-i-matematyka-rozszerzona-plan.md) ([Web version](https://koydo.app/blog/matura-2027-fizyka-i-matematyka-rozszerzona-plan))
 - [Matura 2027 z geografii i WOS-u: spokojny plan powtórek krok po kroku](./matura-2027-geografia-i-wos-plan-powtorek.md) ([Web version](https://koydo.app/blog/matura-2027-geografia-i-wos-plan-powtorek))
 - [Matura 2027: harmonogram powtórek styczeń–maj i plan rodzica](./matura-2027-harmonogram-powtorek-styczen-maj-plan-rodzica.md) ([Web version](https://koydo.app/blog/matura-2027-harmonogram-powtorek-styczen-maj-plan-rodzica))
+- [Matura 2027 z historii i WOS: skuteczna praca ze źródłami pisanymi i mapą](./matura-2027-historia-i-wos-analiza-zrodel-plan.md) ([Web version](https://koydo.app/blog/matura-2027-historia-i-wos-analiza-zrodel-plan))
 - [Matura 2027: jak pracować z arkuszami CKE po 15 minut dziennie krok po kroku](./matura-2027-jak-pracowac-z-arkuszami-cke-krok-po-kroku.md) ([Web version](https://koydo.app/blog/matura-2027-jak-pracowac-z-arkuszami-cke-krok-po-kroku))
 - [Matura 2027 z języka angielskiego: plan na część ustną i pisemną](./matura-2027-jezyk-angielski-ustny-i-pisemny-plan.md) ([Web version](https://koydo.app/blog/matura-2027-jezyk-angielski-ustny-i-pisemny-plan))
 - [Matura 2027: plan powtórek z polskiego i matematyki na ferie zimowe](./matura-2027-jezyk-polski-i-matematyka-plan-na-ferie-zimowe.md) ([Web version](https://koydo.app/blog/matura-2027-jezyk-polski-i-matematyka-plan-na-ferie-zimowe))

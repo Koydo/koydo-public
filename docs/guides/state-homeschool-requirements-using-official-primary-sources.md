@@ -8,7 +8,7 @@ One of the hardest parts of starting homeschooling mid-year is sorting fact from
 Never rely on a screenshot without a source URL. Visit [`homeschool.koydo.app/homeschooling`](https://homeschool.koydo.app/homeschooling) to review plain summaries alongside direct links to official state education pages.
 
 ### 2. Separate active state funding from pending setups
-When tracking state Education Savings Accounts (`ESA`) or Texas Education Freedom Accounts (`TEFA`), keep real distinctions clear: an active statutory program (`TX` TEFA) differs from programs still finalizing vendor rules (`AL`, `AR`, `AZ`, `SC`) or self-claim state tax credits (`IL`, `MN`). Wait for official program activation notices before budgeting around state reimbursements.
+When tracking state Education Savings Accounts (`ESA`) or Texas Education Freedom Accounts (`TEFA`), keep real distinctions clear: you can pay for Koydo in Texas (`TX`) today. In `AL`, `AR`, `AZ` and `UT` Koydo is approved, but you can't pay for it with the program yet. South Carolina's (`SC`) program is not open to homeschooled children. `IL` and `MN` have tax credits you claim yourself. Wait for official program activation notices before budgeting around state reimbursements.
 
 ### 3. Build consistent records week by week
 Even in low-regulation states, keeping simple subject lists, attendance dates, and clean work samples makes high-school transitions or unexpected moves effortless later on.

@@ -18,18 +18,18 @@ If the handbook has not been updated since the prior school year, call the progr
 
 ---
 
-## Step 2: Check the 2026-2027 Submission Windows
+## Step 2: Check the Application Dates
 
-Missing a window means waiting months for the next one. The table below reflects verified 2026-2027 dates. Confirm each date in your official portal before relying on it.
+These are dates for applying, not for sending receipts. Check them on your program's own page.
 
-| Program | Verified Window | Notes |
+| Program | Applications | Notes |
 |---|---|---|
-| Texas TEFA | Dec 8, 2026 to Mar 4, 2027 | Submit receipts for purchases made within the award period |
-| Wyoming ESA | Opens Dec 10, 2026 | Confirm close date in state portal |
-| Florida ESA | Dec 15, 2026 and Feb 1, 2027 | Two separate windows; check which expenses qualify per window |
-| Arizona ESA | Jan 15 to Jan 31, 2027 | Narrow window; prepare documentation in advance |
+| Texas TEFA | 2027-28 applications close March 4, 2027 | Families buy in the program's marketplace |
+| Wyoming | 2026-27 applications are closed, with no waitlist | Watch the state's page |
+| Florida PEP | 2027-28 applications open February 1, 2027 | A child can't be in PEP and a registered home education program at the same time |
+| Arizona ESA | Check the state's page | The state does not count this as homeschooling |
 
-Set calendar reminders two weeks before each window opens so you have time to gather receipts and check invoice formatting.
+Set a calendar reminder two weeks before an application date so you have time to gather your documents. Rules for sending receipts are separate: look for them in your program's handbook.
 
 ---
 
@@ -107,7 +107,7 @@ A full refund is available within 14 days of any web charge. Contact billing@koy
 ## Before You Submit: Final Checklist
 
 - [ ] Confirmed program is active (not pending rulemaking) in official state handbook
-- [ ] Verified submission window dates in official portal
+- [ ] Checked the dates for applying and for sending receipts on the program's own page
 - [ ] Confirmed vendor and expense category are approved for this program year
 - [ ] Receipt includes student name, billing period, subject description, and dated proof of payment
 - [ ] No mixed bundles with non-covered items on the same transaction
@@ -122,9 +122,9 @@ Reimbursement programs change rules between years. The single most protective ha
 
 No. Koydo does not guarantee state reimbursement. Parents must verify that Koydo is listed as an approved vendor and that subscription curriculum is a covered expense category in their specific state's official ESA or TEFA handbook before purchasing.
 
-### What are the 2026-2027 submission windows for major ESA and TEFA programs?
+### When can families apply to these state programs?
 
-Verified windows for 2026-2027 are: Texas TEFA Dec 8 to Mar 4, Wyoming Dec 10, Florida Dec 15 and Feb 1, and Arizona ESA Jan 15 to Jan 31. Always confirm current dates in your official state portal because windows can shift due to rulemaking updates.
+These are dates for applying, not for sending receipts. Texas TEFA: 2027-28 applications close March 4, 2027. Wyoming: 2026-27 applications are closed, with no waitlist. Florida PEP: 2027-28 applications open February 1, 2027, and a child can't be in PEP and a registered home education program at the same time. Arizona ESA: check the state's page for dates; the state does not count this as homeschooling. Check every date on your program's own page.
 
 ### What information must appear on a receipt or invoice for ESA reimbursement?
 

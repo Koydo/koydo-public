@@ -1,14 +1,14 @@
 # Arizona and Utah Homeschool Laws, ESA Receipts, and Record Habits (2027)
 
-Mountain West homeschoolers enjoy flexible day-to-day teaching, so the main paperwork habit is keeping clean affidavits alongside any scholarship or co-op invoices.
+Mountain West homeschoolers enjoy flexible day-to-day teaching, so the main paperwork habit is keeping your notice or your contract, and your invoices, in one place. In Arizona it is one or the other: a homeschool affidavit, or an ESA contract with the state.
 
 ## Arizona vs. Utah Requirements
 
 | State | Initial Notice | Ongoing Filing | Required Subjects / Records |
 | --- | --- | --- | --- |
 | Arizona (Standard ARS 15-802) | Notarized Affidavit of Intent within 30 days | One-time (unless changing county) | Reading, grammar, math, social studies, science; optional home portfolio |
-| Arizona ESA (ClassWallet) | ESA contract approval | Itemized invoice & quarterly review rules | Detailed receipt descriptions matching approved educational categories |
-| Utah | Signed affidavit with local school board | Per district update notice | Parent-directed instruction; keep confirmation copy at home |
+| Arizona ESA (ClassWallet) | ESA contract with the state, and no homeschool affidavit. The state does not count this as homeschooling | Itemized invoice & quarterly review rules | Detailed receipt descriptions matching approved educational categories |
+| Utah | One-time notice to your local school board | None each year | Parent-directed instruction; keep confirmation copy at home |
 
 ## Free Printable Sheets Ready for Mountain West Homeschoolers
 

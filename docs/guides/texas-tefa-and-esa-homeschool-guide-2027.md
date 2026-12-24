@@ -4,12 +4,12 @@ Homeschool parents lose hours each winter searching social groups for scholarshi
 
 ## Winter 2026 to early 2027 calendar snapshot
 
-| State program | Tracked application window | Planning action for parents |
+| State program | Applications | Planning action for parents |
 |---|---|---|
-| Texas (TEFA) | December 8 to March 4 | Verify state portal requirements early and organize attendance and subject plans |
-| Wyoming | December 10 deadline | Gather residency documentation and learner schedule before submission |
-| Florida | December 15 and February 1 windows | Review state eligibility instructions and wait for official portal notices |
-| Arizona (ESA) | January 15 to January 31 | Prepare student records and curriculum scope notes ahead of opening week |
+| Texas (TEFA) | 2027-28 applications close March 4, 2027 | Verify state portal requirements early and organize attendance and subject plans |
+| Wyoming | 2026-27 applications are closed, with no waitlist | Watch the state's page |
+| Florida PEP | 2027-28 applications open February 1, 2027 | A child can't be in PEP and a registered home education program at the same time |
+| Arizona (ESA) | Check the state's page | The state does not count this as homeschooling |
 
 *Always verify exact dates, covered expense categories, and official merchant approvals directly inside each state's published handbook before submitting.*
 
@@ -26,9 +26,9 @@ Every family situation changes across a school year. Check refund rules in writi
 
 ## Frequently Asked Questions
 
-### When are the verified winter 2026-2027 US ESA and TEFA windows?
+### When can families apply to these state programs?
 
-Tracked public windows include Texas TEFA (December 8 to March 4), Wyoming (December 10), Florida (December 15 and February 1 milestones), and Arizona (January 15 to January 31). Always confirm final cutoffs directly on each state's official portal.
+These are dates for applying, not for sending receipts. Texas TEFA: 2027-28 applications close March 4, 2027. Wyoming: 2026-27 applications are closed, with no waitlist. Florida PEP: 2027-28 applications open February 1, 2027, and a child can't be in PEP and a registered home education program at the same time. Arizona ESA: check the state's page for dates; the state does not count this as homeschooling. Check every date on your program's own page.
 
 ### What records do homeschool families usually organize before applying or renewing?
 

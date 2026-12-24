@@ -56,7 +56,7 @@ Portal reviewers check for specific fields. A receipt that looks complete to you
 - [ ] Amount charged, broken out by line item if multiple items are on one order
 - [ ] Dated proof of payment (bank statement, credit card confirmation, or portal payment record)
 
-If you purchase a Koydo Homeschool plan at koydo.school/families, your billing confirmation email will show the plan name, charge date, and amount. You will need to add the student's name and the subject scope covered to any documentation you submit to your portal, since a subscription receipt alone may not satisfy all fields.
+In Texas, buy in the program's marketplace, not on our site. If you purchase a Koydo Homeschool plan at koydo.school/families, your billing confirmation email will show the plan name, charge date, and amount. You will need to add the student's name and the subject scope covered to any documentation you submit to your portal, since a subscription receipt alone may not satisfy all fields.
 
 ---
 

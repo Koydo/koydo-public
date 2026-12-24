@@ -8,7 +8,7 @@ Mountain West homeschoolers enjoy flexible day-to-day teaching, so the main pape
 | --- | --- | --- | --- |
 | Arizona (Standard ARS 15-802) | Notarized Affidavit of Intent within 30 days | One-time (unless changing county) | Reading, grammar, math, social studies, science; optional home portfolio |
 | Arizona ESA (ClassWallet) | ESA contract with the state, and no homeschool affidavit. The state does not count this as homeschooling | Itemized invoice & quarterly review rules | Detailed receipt descriptions matching approved educational categories |
-| Utah | Signed affidavit with local school board | Per district update notice | Parent-directed instruction; keep confirmation copy at home |
+| Utah | One-time notice to your local school board | None each year | Parent-directed instruction; keep confirmation copy at home |
 
 ## Free Printable Sheets Ready for Mountain West Homeschoolers
 
